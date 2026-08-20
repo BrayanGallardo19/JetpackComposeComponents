@@ -1,4 +1,4 @@
-# 🎨 Jetpack Compose Components
+# 🎨 Jetpack Compose Catalog
 
 Catálogo navegable de componentes básicos de UI construido con **Jetpack Compose** y **Material 3**, pensado como referencia práctica de los elementos fundamentales de la interfaz en Android.
 
